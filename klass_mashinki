@@ -1,0 +1,19 @@
+class Car():
+    def __init__(self, brand, color, model="Toyota Camry"):
+        self.brand = brand
+        self.color = color
+        self.model = model
+    def info(car):
+        print(f'У вас {car.brand}, цвет: {car.color}, модель: {car.model}')
+    def fuel(self, fuel):
+        print(f'Топливо в баке {self.brand} {self.model}: {fuel}')
+car1 = Car("BMW", "синий", "X5")
+car2 = Car("Mercedes", "чёрный", "E-Class")
+car3 = Car("Audi", "белый")
+car1.info()
+car2.info()
+car3.info()
+car3.color = "серый"
+car3.info()
+car3.fuel(">50%")
+car3.fuel("<50%")
